@@ -8,7 +8,7 @@ Building modern digital experiences and exploring intelligent, data-driven solut
 
 - 🎓 Pursuing **M.Tech in Data Science** at **Amrita Vishwa Vidyapeetham**, Bengaluru
 - ⚡ B.E. in **Electrical and Electronics Engineering**, Velammal Engineering College, Chennai
-- 🔭 Previously worked at **Aastra Technologies** as a Software Engineering Intern
+- 🔭 Previously worked at **Aastra Technologies** as a Software Engineer
 - 🌱 Currently exploring **Machine Learning**, **Statistical Inference**, **Graph Neural Networks**, and **Scalable Data Engineering**
 - 🔬 Interested in **Financial Analytics**, **Geospatial Intelligence**, and **Economic Nowcasting**
 - 🚀 Passionate about connecting **Software Engineering** with **Data Science**
