@@ -40,6 +40,7 @@ Building modern digital experiences and exploring intelligent, data-driven solut
   <img src="https://img.shields.io/badge/Time%20Series%20Analysis-4682B4?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Spatial%20Analytics-228B22?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Hypothesis%20Testing-795548?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Power%20BI-805528?style=for-the-badge"/>
 </p>
 
 ### ⚙️ Libraries / Frameworks / State Management
